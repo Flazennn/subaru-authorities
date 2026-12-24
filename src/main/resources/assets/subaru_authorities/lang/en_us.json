@@ -1,0 +1,20 @@
+{
+	"key.categories.subaru_authorities": "Subaru's Authorities",
+	"key.subaru_authorities.invisible_providence": "Summon / Retract Hand",
+	"key.subaru_authorities.grab": "Latch / Release Mob",
+	"key.subaru_authorities.smash": "Smash to Ground",
+	"key.subaru_authorities.throw": "Throw Far",
+	"power.subaru_authorities.sloth": "Invisible Providence (Sloth)",
+	"message.subaru_authorities.no_power": "You do not have %s.",
+	"message.subaru_authorities.too_weak": "Your body cannot bear the cost.",
+	"message.subaru_authorities.miss": "The hand grasps nothing.",
+	"message.subaru_authorities.hand_not_out": "The hand is not out. Press V first.",
+	"message.subaru_authorities.not_holding": "The hand holds nothing.",
+	"message.subaru_authorities.latched": "Latched on. G = release, C = smash down, B = throw far.",
+	"command.subaru_authorities.unknown_power": "Unknown power \"%s\". Available: %s",
+	"command.subaru_authorities.granted": "Granted %s to %s player(s).",
+	"command.subaru_authorities.revoked": "Removed %s from %s player(s).",
+	"command.subaru_authorities.revoked_all": "Removed all powers from %s player(s).",
+	"command.subaru_authorities.list": "%s: %s",
+	"command.subaru_authorities.none": "none"
+}
