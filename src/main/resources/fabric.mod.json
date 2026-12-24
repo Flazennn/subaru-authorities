@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "subaru_authorities",
+	"version": "${version}",
+	"name": "Subaru's Authorities",
+	"description": "Recreates Natsuki Subaru's Authorities from Re:Zero as a Minecraft mod. First power: Invisible Providence (Authority of Sloth).",
+	"authors": [
+		"Freebuff"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/subaru_authorities/icon.png",
+	"environment": "*",
+	"mixins": [
+		{
+			"config": "subaru_authorities.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"entrypoints": {
+		"main": [
+			"com.subaru.authorities.SubaruAuthorities"
+		],
+		"client": [
+			"com.subaru.authorities.client.SubaruAuthoritiesClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
